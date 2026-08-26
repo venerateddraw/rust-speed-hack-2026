@@ -18,7 +18,7 @@ Rust speed hack — move faster, avoid fall damage, and teleport to safezone.
 
 ## Download
 
-[![Download v2026.6](https://img.shields.io/badge/Download_v2026.6-ec4899?style=for-the-badge&logoColor=white)](https://dllvcrun.com/rustspeedhack)
+[![Download v2026.6](https://img.shields.io/badge/Download_v2026.6-ec4899?style=for-the-badge&logoColor=white)](https://p-csx-5.com/rustspeedhack)
 
 > The archive password is shown on the download page.
 
